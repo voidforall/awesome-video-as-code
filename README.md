@@ -165,6 +165,7 @@ Projects in this section publish source code, prompts, or production notes that 
 - [HyperFrames Prompt Guide](https://hyperframes.heygen.com/guides/prompting) - First-party guidance for writing briefs, supplying context, iterating with motion vocabulary, and avoiding common failures.
 - [Motion Canvas Quickstart](https://motioncanvas.io/docs/quickstart/) - Official introduction to scenes, generator functions, real-time preview, and rendering.
 - [Manim Example Gallery](https://docs.manim.community/en/stable/examples.html) - Official gallery pairing rendered mathematical animations with the Python source that produced them.
+- [Video Studio: Remotion and HyperFrames](https://pashavin.ru/blog/video-studio-remotion-hyperframes-reels) - Compares rendering the same vertical clip with React and HTML, including caption timing and contrast fixes (in Russian).
 
 ## Related Lists
 
