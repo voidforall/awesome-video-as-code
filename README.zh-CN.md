@@ -156,6 +156,7 @@ Video as code 把可执行代码当作视觉媒介：agent 编写 HTML、Canvas�
 - [HyperFrames Prompt Guide](https://hyperframes.heygen.com/guides/prompting) - 关于撰写 brief、提供上下文、使用动效词汇迭代和避免常见错误的官方指南。
 - [Motion Canvas Quickstart](https://motioncanvas.io/docs/quickstart/) - 关于场景、生成器函数、实时预览和渲染的官方入门教程。
 - [Manim Example Gallery](https://docs.manim.community/en/stable/examples.html) - 把数学动画成片与对应 Python 源码并列展示的官方示例库。
+- [Video Studio: Remotion and HyperFrames](https://pashavin.ru/blog/video-studio-remotion-hyperframes-reels) - 对比使用 React 和 HTML 渲染同一段竖屏视频的流程，并介绍字幕定时和对比度修复（俄语）。
 
 ## 相关列表
 
