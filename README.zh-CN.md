@@ -63,6 +63,8 @@ Video as code 把可执行代码当作视觉媒介：agent 编写 HTML、Canvas�
 - [p5.js](https://github.com/processing/p5.js) - 面向 Canvas 和 WebGL 的创意编程库，可由浏览器渲染器逐帧捕获。
 - [Three.js](https://github.com/mrdoob/three.js) - 用于 WebGL 场景的 JavaScript 3D 引擎，可配合浏览器视频渲染器使用。
 
+- [MyLecture](https://github.com/touhid314/mylecture) - 代码渲染的 Windows 和 macOS 视频工作室；连接的 AI agent 编写可编辑的 HTML/SVG 场景，支持按时间定位的播放、本地旁白和 MP4 导出；源代码可查阅，采用 CC BY-NC 4.0 非商业许可。
+
 ## Agent 技能与工具
 
 <p align="center">
