@@ -108,6 +108,8 @@ The core path is **brief → agent → executable visual code → deterministic 
 - [Blender MCP](https://github.com/ahujasid/mcp-for-blender) - Code-rendered community integration that lets language models control Blender scenes and render conventional 3D animation.
 - [OpenChatCut](https://github.com/0xsline/OpenChatCut) - Hybrid local-first conversational video editor whose MCP server and agent skills let coding agents edit a multitrack timeline through reviewable draft sessions before Remotion and FFmpeg export.
 
+- [scenecn](https://github.com/WhyTan00/scenecn) - Code-rendered Three.js and WebGPU 3D asset registry, zero-install CLI, and stdio MCP server that copies deterministic procedural TypeScript 3D components directly into HyperFrames, Remotion, or Three.js projects.
+
 ## Production Pipeline
 
 <p align="center">
