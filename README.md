@@ -107,6 +107,7 @@ The core path is **brief → agent → executable visual code → deterministic 
 - [mimic-mcp](https://github.com/pouyashahrdami/mimic-mcp) - Hybrid MCP server that analyzes a reference reel, scaffolds a Remotion project from supplied footage, renders it, and performs a visual review.
 - [Blender MCP](https://github.com/ahujasid/mcp-for-blender) - Code-rendered community integration that lets language models control Blender scenes and render conventional 3D animation.
 - [OpenChatCut](https://github.com/0xsline/OpenChatCut) - Hybrid local-first conversational video editor whose MCP server and agent skills let coding agents edit a multitrack timeline through reviewable draft sessions before Remotion and FFmpeg export.
+- [Vidmoat](https://developer.vidmoat.com/developer) - Hosted hybrid video editor with a remote MCP server and REST API that let agents import footage, run timeline edit commands, preview frames, and render MP4s, while a person can review and adjust the same multi-track timeline in the web editor.
 
 ## Production Pipeline
 
