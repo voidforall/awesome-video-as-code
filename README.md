@@ -71,6 +71,7 @@ The core path is **brief → agent → executable visual code → deterministic 
 - [MoviePy](https://github.com/Zulko/moviepy) - Hybrid Python library for scripted cutting, compositing, effects, titles, and encoding.
 - [p5.js](https://github.com/processing/p5.js) - Code-rendered creative-coding library for Canvas and WebGL visuals that can be captured frame by frame.
 - [Three.js](https://github.com/mrdoob/three.js) - Code-rendered JavaScript 3D engine for WebGL scenes that can be captured by browser-based video renderers.
+- [MyLecture](https://github.com/touhid314/mylecture) - Code-rendered Windows and macOS studio where connected AI agents author editable HTML/SVG scenes with time-based playback, local narration, and MP4 export; source-available under CC BY-NC 4.0.
 
 ## Agent Skills and Tooling
 
