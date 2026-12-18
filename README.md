@@ -112,6 +112,7 @@ The core path is **brief → agent → executable visual code → deterministic 
 - [CutVoke](https://github.com/frankShan001/CutVoke) - Hybrid local-first desktop video editor whose built-in MCP server, CLI, and agent skill let coding agents cut, caption, and add effects on a non-destructive multitrack timeline that a person then finishes by hand, with FFmpeg export.
 - [Montage (trymontage.ai)](https://trymontage.ai/docs) - Hybrid hosted MCP server for rendering HTML/GSAP motion graphics and FFmpeg edits in the cloud and revising cuts from frame-specific feedback.
 - [OpenAssets-3D](https://github.com/WhyTan00/openassets-3d) - Code-rendered Three.js assets for HyperFrames and Remotion. The MCP server returns deterministic TypeScript source and the CLI copies it into a project.
+- [Vidmoat](https://developer.vidmoat.com/developer) - Hybrid web editor with MCP and REST access for editing a shared timeline, previewing frames, and rendering MP4s. Live keys require a paid plan.
 
 ## Production Pipeline
 

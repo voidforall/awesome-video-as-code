@@ -103,6 +103,7 @@ Video as code 把可执行代码当作视觉媒介：agent 编写 HTML、Canvas�
 - [CutVoke](https://github.com/frankShan001/CutVoke) - 混合型本地优先桌面视频编辑器，内置 MCP 服务、CLI 和 agent 技能，让 coding agent 在非破坏性多轨时间线上剪辑、加字幕和特效，再由人在同一时间线上手动完成，并通过 FFmpeg 导出。
 - [Montage (trymontage.ai)](https://trymontage.ai/docs) - 混合型托管 MCP 服务，支持在云端渲染 HTML/GSAP 动效和 FFmpeg 剪辑，并根据逐帧批注修改视频。
 - [OpenAssets-3D](https://github.com/WhyTan00/openassets-3d) - 适用于 HyperFrames 和 Remotion 的 Three.js 代码渲染素材库。MCP 服务返回可确定性渲染的 TypeScript 源码，CLI 可将源码复制到项目中。
+- [Vidmoat](https://developer.vidmoat.com/developer) - 混合型网页视频编辑器，支持通过 MCP 和 REST 接口编辑共享时间线、预览画面并渲染 MP4。正式密钥需付费订阅。
 
 ## 生产管线
 
