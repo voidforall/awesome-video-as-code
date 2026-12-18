@@ -83,6 +83,7 @@ Video as code 把可执行代码当作视觉媒介：agent 编写 HTML、Canvas�
 - [brag](https://github.com/latent-spaces/brag) - 把刚完成的项目做成发布短片的 agent 技能：规划叙事、撰写构图简报，再用 HyperFrames 渲染，并附带配乐和可选旁白。
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - 由 agent 编排的视频生产系统，以 YAML 管线、技能文件和 Python 工具调用 Remotion、HyperFrames 与 FFmpeg，基于档案素材、图库素材或可选的生成式素材合成画面。
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - 为 coding agent 提供本地 FFmpeg 工具的技能与 MCP 服务，工具附机器可读的接口约定，覆盖剪辑、字幕、画幅适配、响度、交付检查和平台导出。
+- [Launchry Skills](https://launchry.dev/install/agent.md) - 按版本提供发布视频制作技能，指导 coding agent 用产品简报和实际界面截图或录屏制作可编辑工程与渲染预览。
 
 ## MCP 服务与集成
 

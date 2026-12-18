@@ -92,6 +92,7 @@ The core path is **brief → agent → executable visual code → deterministic 
 - [brag](https://github.com/latent-spaces/brag) - Code-rendered agent skill that turns a finished project into a short launch video by planning the story, writing a composition brief, and rendering it with HyperFrames, bundled music, and optional narration.
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Hybrid agent-orchestrated production system whose YAML pipelines, skill files, and Python tools compose scenes with Remotion, HyperFrames, and FFmpeg from archival footage, stock media, or optional generated assets.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Pipeline skill and MCP server giving coding agents local FFmpeg tools with machine-readable contracts for cutting, captions, reframing, loudness, delivery checks, and platform exports.
+- [Launchry Skills](https://launchry.dev/install/agent.md) - Versioned video production skills that guide a coding agent from product briefs and UI captures to editable launch-video projects and rendered previews.
 
 ## MCP Servers and Integrations
 
