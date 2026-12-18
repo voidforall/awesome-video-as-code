@@ -109,6 +109,7 @@ The core path is **brief → agent → executable visual code → deterministic 
 - [Blender MCP](https://github.com/ahujasid/mcp-for-blender) - Code-rendered community integration that lets language models control Blender scenes and render conventional 3D animation.
 - [OpenChatCut](https://github.com/0xsline/OpenChatCut) - Hybrid local-first conversational video editor whose MCP server and agent skills let coding agents edit a multitrack timeline through reviewable draft sessions before Remotion and FFmpeg export.
 - [CutVoke](https://github.com/frankShan001/CutVoke) - Hybrid local-first desktop video editor whose built-in MCP server, CLI, and agent skill let coding agents cut, caption, and add effects on a non-destructive multitrack timeline that a person then finishes by hand, with FFmpeg export.
+- [Montage (trymontage.ai)](https://trymontage.ai/docs) - Hybrid hosted MCP server for rendering HTML/GSAP motion graphics and FFmpeg edits in the cloud and revising cuts from frame-specific feedback.
 
 ## Production Pipeline
 
