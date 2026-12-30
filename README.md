@@ -94,6 +94,7 @@ The core path is **brief → agent → executable visual code → deterministic 
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Hybrid agent-orchestrated production system whose YAML pipelines, skill files, and Python tools compose scenes with Remotion, HyperFrames, and FFmpeg from archival footage, stock media, or optional generated assets.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Pipeline skill and MCP server giving coding agents local FFmpeg tools with machine-readable contracts for cutting, captions, reframing, loudness, delivery checks, and platform exports.
 - [Launchry Skills](https://launchry.dev/install/agent.md) - Versioned video production skills that guide a coding agent from product briefs and UI captures to editable launch-video projects and rendered previews.
+- [DESIGN:OS SVG Animation](https://github.com/jangtrinh/design-os-svg-animation) - Free local pipeline that lets coding agents author deterministic vector animations and export 1080p video at 60 fps.
 
 ## MCP Servers and Integrations
 
